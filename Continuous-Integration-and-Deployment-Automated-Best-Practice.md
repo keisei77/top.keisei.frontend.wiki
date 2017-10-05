@@ -20,4 +20,4 @@
   > 1. Add your github's repository url , credentials and branch to fetch code.
   > 2. Select `Send files or execute commands over SSH after the build runs` then write specified shell commands at `Exec command` field.
 ## At last, congratulations to you!
-One more thing, if your are confused about something, please contact me with <a href="mailto:keisei.jia@gmail.com">keisei.jia@gmail.com</a>.
+One more thing, if your are confused about something, please contact me via <a href="mailto:keisei.jia@gmail.com">keisei.jia@gmail.com</a>.
