@@ -1,4 +1,4 @@
-# How to save your times by using jenkins and github
+# How to save your time by using jenkins and github
 > This essay is used to recording steps to setup a automated deployment environment and assuming you have a little knowledge about bash, git, docker and etc. By the way, following content is based on `Windows 10 Professional Operating System`.
 ## Now let's begin.
 ### 1. Use docker to activate a server to host jenkins
